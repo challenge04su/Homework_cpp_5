@@ -1,0 +1,16 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-Homework-7183.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:\About git\Homework_cpp_5\Homework\Intermediate\Build\Win64\x64\HomeworkEditor\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h.obj"
+"C:\About git\Homework_cpp_5\Homework\Intermediate\Build\Win64\x64\UnrealEditor\Development\Homework\Homework.init.gen.cpp.obj"
+"C:\About git\Homework_cpp_5\Homework\Intermediate\Build\Win64\x64\UnrealEditor\Development\Homework\MoveRotationActor.gen.cpp.obj"
+"C:\About git\Homework_cpp_5\Homework\Intermediate\Build\Win64\x64\UnrealEditor\Development\Homework\Homework.cpp.obj"
+"C:\About git\Homework_cpp_5\Homework\Intermediate\Build\Win64\x64\UnrealEditor\Development\Homework\MoveRotationActor.cpp.obj"
+"C:\About git\Homework_cpp_5\Homework\Intermediate\Build\Win64\x64\UnrealEditor\Development\Homework\PerModuleInline.gen.cpp.obj"
+"C:\About git\Homework_cpp_5\Homework\Intermediate\Build\Win64\x64\UnrealEditor\Development\Homework\Default.rc2.res"
+/OUT:"C:\About git\Homework_cpp_5\Homework\Intermediate\Build\Win64\x64\UnrealEditor\Development\Homework\UnrealEditor-Homework-7183.lib"

@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "Homework",
+			"Path": "..\\Source\\Homework.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "HomeworkEditor",
+			"Path": "..\\Source\\HomeworkEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

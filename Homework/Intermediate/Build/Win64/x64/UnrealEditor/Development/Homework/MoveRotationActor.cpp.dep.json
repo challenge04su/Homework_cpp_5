@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\about git\\homework_cpp_5\\homework\\source\\homework\\private\\moverotationactor.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\about git\\homework_cpp_5\\homework\\intermediate\\build\\win64\\x64\\homeworkeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\about git\\homework_cpp_5\\homework\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\homework\\definitions.homework.h",
+            "c:\\about git\\homework_cpp_5\\homework\\source\\homework\\public\\moverotationactor.h",
+            "c:\\about git\\homework_cpp_5\\homework\\intermediate\\build\\win64\\unrealeditor\\inc\\homework\\uht\\moverotationactor.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
